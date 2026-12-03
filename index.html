@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demyan Davydov</title>
+<meta name="description" content="Demyan Davydov, author of Log Tracy, a DLT Viewer and Log Viewer for huge logs.">
+<style>
+  :root { --bg: #ffffff; --fg: #1d2330; --muted: #5b6475; --card: #f4f6fa; --line: #dde2ea; --accent: #2f6fed; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14171d; --fg: #e4e8ef; --muted: #9aa4b5; --card: #1d222b; --line: #2c3340; --accent: #5b92ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 36rem; margin: 0 auto; padding: 4rem 1.25rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.25rem; }
+  h2 { font-size: 1.2rem; margin: 2.5rem 0 0.75rem; }
+  p { margin: 0; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); }
+  .card { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1.1rem 1.2rem; color: var(--fg); text-decoration: none; }
+  .card:hover { border-color: var(--accent); }
+  .card strong { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Demyan Davydov</h1>
+  <p class="muted"><a href="https://github.com/demyan-davydov">GitHub</a></p>
+
+  <h2>Projects</h2>
+  <a class="card" href="/log_tracy/">
+    <strong>Log Tracy</strong>
+    <p class="muted">A DLT Viewer and Log Viewer for logs of many gigabytes. Free, for macOS, Linux and Windows.</p>
+  </a>
+</main>
+</body>
+</html>
